@@ -1,0 +1,7 @@
+{
+  "name": "bill",
+  "description": "A web application to generate and print professional-looking bills from JSON data. Input your bill details in JSON format, or scan a QR code, to see a live preview, then print a clean, formatted receipt.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
